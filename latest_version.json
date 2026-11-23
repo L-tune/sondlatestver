@@ -1,7 +1,7 @@
 {
-  "version": "11.7.1",
-  "build": "186",
-  "releaseNotes": "SOND 11.7.1\n\nIf a recording stops on its own, SOND now tells you within a minute. Tap the notification and SOND starts recording again. Everything recorded before that is saved. Also fixed: a rare crash right after launch and a freeze when sharing audio.",
+  "version": "11.7.2",
+  "build": "187",
+  "releaseNotes": "SOND 11.7.2\n\nRecordings SOND picked up after the app was closed mid-recording now play on your phone. The library opens faster, search no longer crashes on duplicate entries, and a yearly App Store subscription gets full monthly minutes for every month.",
   "minimumAppVersion": "10.9.1",
   "updateRequired": false
 }
