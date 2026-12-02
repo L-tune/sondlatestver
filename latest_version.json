@@ -1,7 +1,7 @@
 {
-  "version": "11.9.0",
-  "build": "190",
-  "releaseNotes": "SOND 11.9.0\n\nPerson profile: after a meeting, tap a person and SOND reads them from their own words: what they really want, what they fear and how to talk to them next. Your first profile is free.",
+  "version": "12.0.0",
+  "build": "191",
+  "releaseNotes": "SOND 12.0.0\n\nSOND on your iPhone and SOND for Mac now work as one library: recordings, deletions, renames, speaker names, labels and chats sync both ways.",
   "minimumAppVersion": "10.9.1",
   "updateRequired": false
 }
