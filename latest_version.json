@@ -1,7 +1,7 @@
 {
-  "version": "12.0.0",
-  "build": "191",
-  "releaseNotes": "SOND 12.0.0\n\nSOND on your iPhone and SOND for Mac now work as one library: recordings, deletions, renames, speaker names, labels and chats sync both ways.",
+  "version": "12.1.0",
+  "build": "192",
+  "releaseNotes": "SOND 12.1.0\n\nReview yourself after a meeting: tap your own circle in People in the meeting and SOND shows where you were strong, where you gave in, and what to do differently next time.",
   "minimumAppVersion": "10.9.1",
   "updateRequired": false
 }
