@@ -2,7 +2,7 @@
 
 Version information for SOND iOS app update checker.
 
-Current: **12.1.0 (192)**, released to the App Store on 2026-12-04.
+Current: **12.2.0 (194)**, released to the App Store on 2026-12-05.
 
 ## latest_version.json
 

@@ -1,7 +1,7 @@
 {
-  "version": "12.1.0",
-  "build": "192",
-  "releaseNotes": "SOND 12.1.0\n\nReview yourself after a meeting: tap your own circle in People in the meeting and SOND shows where you were strong, where you gave in, and what to do differently next time.",
+  "version": "12.2.0",
+  "build": "194",
+  "releaseNotes": "SOND 12.2.0\n\nOne profile per person across all your meetings, a price check before paid builds, pause right in the profile, more accurate minutes.",
   "minimumAppVersion": "10.9.1",
   "updateRequired": false
 }
